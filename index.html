@@ -73,6 +73,8 @@ button{font:inherit;color:inherit}
 .brand span,.top-link span{padding-top:.18em}
 .top-link{display:flex;align-items:center;gap:8px;min-height:44px;padding-inline:4px;text-decoration:none;font-size:1rem;line-height:1}
 .top-link svg{width:26px;height:26px}
+/* on the smallest phones only the Instagram icon shows; screen readers still get the label */
+@media (max-width:359px){.top-link span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
 h1{margin-top:10px;font-size:clamp(2.4rem,12.6vw,5rem);line-height:1;letter-spacing:-.01em}
 .verb{position:relative;display:inline-block;appearance:none;border:0;background:none;padding:0;margin:0;letter-spacing:inherit;color:var(--coral);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .45s var(--spring)}
 .verb::after{content:"";position:absolute;left:.04em;right:.04em;bottom:.09em;height:.085em;border-radius:99px;background:var(--cream);transform:scaleX(0);transform-origin:0 50%;transition:transform .45s var(--out)}
