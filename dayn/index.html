@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Dayn</title>
+<link rel="icon" href="/assets/dayn-icon.webp" type="image/webp">
+<style>
+:root{--bg:#f4f4f4;--card:#fff;--line:#e2e2e2;--fg:#0a0a0a;--muted:#5c5c5c;--accent:#0b6b4f}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#121212;--line:#2a2a2a;--fg:#fff;--muted:#a3a3a3;--accent:#6fe3b4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:680px;margin:0 auto;padding:56px 20px 72px}
+.icon{display:block;width:72px;height:72px;margin-bottom:20px;border-radius:22%;box-shadow:0 0 0 1px var(--line)}
+h1{font-size:32px;line-height:1.2;margin:0 0 6px;letter-spacing:-.02em}
+h2{font-size:19px;margin:36px 0 8px}
+h3{font-size:17px;margin:0 0 4px}
+p{margin:0 0 14px}
+.meta{color:var(--muted);font-size:15px;margin-bottom:28px}
+.card{margin:0 0 12px;padding:18px 18px 4px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
+a{color:var(--accent);overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--fg);outline-offset:3px;border-radius:4px}
+footer{margin-top:48px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<img class="icon" src="/assets/dayn-icon.webp" width="192" height="192" alt="Dayn app icon">
+<h1>Dayn</h1>
+<p class="meta">For iPhone</p>
+<p>Dayn keeps track of money you lend and borrow. Write down what you gave and what you got, and it shows the balance with each person.</p>
+<h2>Support</h2>
+<p>Questions or feedback: <a href="mailto:m.sirajuddin.bm@icloud.com">m.sirajuddin.bm@icloud.com</a></p>
+<h2>Common questions</h2>
+<section class="card">
+<h3>I deleted an entry by mistake</h3>
+<p>Tap Undo in the bar that appears at the bottom of the page. It stays for six seconds. After that, shaking your iPhone can still undo it, as long as Dayn has stayed open and Shake to Undo is on in the iPhone's Accessibility settings.</p>
+<p>Deleting a person deletes every entry with them, and that cannot be undone.</p>
+</section>
+<section class="card">
+<h3>How do I restore Dayn Pro?</h3>
+<p>Dayn Pro is one payment, with no subscription. On a new iPhone, or after installing Dayn again, open Settings in Dayn, tap the Unlock button on the Dayn Pro card, then tap Restore purchase. Use the same Apple Account you bought it with.</p>
+</section>
+<section class="card">
+<h3>How do I move to a new iPhone?</h3>
+<p>Moving everything from your old iPhone when you set up the new one, or restoring its backup, brings Dayn's entries along.</p>
+<p>With Dayn Pro you can use iCloud sync: turn it on on the old iPhone and wait until it says On, then turn it on on the new one, signed in to the same iCloud account. Your currencies and other settings are chosen again on the new iPhone.</p>
+<p>You can also export a CSV file on the old iPhone and import it on the new one. Photos on entries are not in the file.</p>
+<p>Check that everything has arrived before you erase the old iPhone.</p>
+</section>
+<section class="card">
+<h3>How do I import or export?</h3>
+<p>Open Settings, then Import or export. Export CSV puts every person and entry in one file, which you can save or share. Photos are left out.</p>
+<p>Import CSV shows what a file will add before anything is added, and never changes or removes what is already in Dayn. The columns it reads are listed on the same page. Keep the id column, and a file imported twice adds nothing the second time.</p>
+</section>
+<section class="card">
+<h3>How do I turn on iCloud sync?</h3>
+<p>iCloud sync is part of Dayn Pro and is off until you turn it on. Sign in to iCloud in the iPhone's Settings app, then open Settings in Dayn and switch on iCloud sync. The line below the switch says On when it is working, or what to do if it is not.</p>
+<p>Turning it off stops sending, and leaves the copy in your iCloud as it is. Turn it off before you sign out of iCloud or change accounts, because iOS can remove synced entries from the iPhone when the account changes.</p>
+</section>
+<h2>Privacy</h2>
+<p>Dayn has no account, no ads and no analytics, and nothing is sent to us. Read the <a href="privacy/">privacy policy</a>.</p>
+<footer>Dayn keeps a record of what you write down. It does not move money. <a href="/">madebysirajuddin</a></footer>
+</main>
+</body>
+</html>

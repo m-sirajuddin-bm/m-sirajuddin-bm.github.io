@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sirajuddin · Apps, websites and games you can tap, click &amp; play</title>
-<meta name="description" content="Sirajuddin designs and builds mobile apps, websites and games, from the first idea to launch day. Latest launch: Gravity Golf: Planet Putt, out now on iPhone. Coming soon: Baseline for iPhone and Apple Watch.">
+<meta name="description" content="Sirajuddin designs and builds mobile apps, websites and games, from the first idea to launch day. Latest launch: Gravity Golf: Planet Putt, out now on iPhone. Coming soon: Baseline for iPhone and Apple Watch, and Dayn for iPhone.">
 <meta name="theme-color" content="#1B1340">
 <meta name="color-scheme" content="dark">
 <!-- After the domain switch, change these three URLs to https://madebysirajuddin.com/. -->
@@ -258,7 +258,7 @@ h1{margin-top:10px;font-size:clamp(2.4rem,12.6vw,5rem);line-height:1;letter-spac
   radial-gradient(1.5px 1.5px at 22% 72%,rgba(255,255,255,.5) 50%,transparent 51%),radial-gradient(2px 2px at 63% 86%,rgba(255,255,255,.5) 50%,transparent 51%)}
 .gg>*{position:relative}
 .ghost{position:absolute!important;left:0;top:26%;white-space:nowrap;font-size:clamp(7rem,34vw,22rem);line-height:.8;color:transparent;-webkit-text-stroke:2px rgba(247,245,255,.13);pointer-events:none;will-change:transform}
-.gg h2,.bl h2{font-size:clamp(2.75rem,14.4vw,5.5rem);line-height:.96;letter-spacing:-.01em}
+.gg h2,.bl h2,.dn h2{font-size:clamp(2.75rem,14.4vw,5.5rem);line-height:.96;letter-spacing:-.01em}
 .gg h2 em{font-style:normal;color:var(--amber)}
 .gg-lede{margin-top:16px;max-width:29ch;color:var(--lilac);text-wrap:pretty}
 .gg-lede b{color:var(--white)}
@@ -305,7 +305,7 @@ h1{margin-top:10px;font-size:clamp(2.4rem,12.6vw,5rem);line-height:1;letter-spac
   .gg{padding:104px 0 96px;border-radius:64px 64px 0 0}
   .gg-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);column-gap:56px;align-items:center}
   .gg-grid>*{grid-column:1}
-  .gg h2,.bl h2{font-size:min(7.6vw,5.5rem)}
+  .gg h2,.bl h2,.dn h2{font-size:min(7.6vw,5.5rem)}
   .stage2{grid-column:2;grid-row:1/span 4;margin:0 auto;width:min(26vw,320px)}
   .facts{margin-top:30px}
   .shots{max-width:1160px;margin-inline:auto;margin-top:110px;padding-inline:var(--pad);overflow:visible;gap:22px}
@@ -353,16 +353,79 @@ h1{margin-top:10px;font-size:clamp(2.4rem,12.6vw,5rem);line-height:1;letter-spac
   .bl-fine{margin-top:48px}
 }
 
+/* ---------- coming soon: Dayn, in the app's black and white. The ground is a balance: debts pile up on it and it tips ---------- */
+.dn{position:relative;z-index:1;margin-top:clamp(28px,9svh,90px);padding-top:64px;border-radius:40px;overflow:hidden;overflow:clip;color:#fff;background:#000;--mint:#6FE3B4;--rust:#FF9D66}
+.dn>*{position:relative}
+.dn :focus-visible{outline-color:#fff}
+.dn .bl-icon{box-shadow:0 0 0 2px #2A2A2A}
+.dn h2 em{font-style:normal;color:var(--mint)}
+.dn .gg-lede,.dn .facts li,.dn .get p{color:#A3A3A3}
+.dn .gg-lede b,.dn .facts b,.dn .get p a{color:#fff}
+.dn .facts svg{color:var(--mint)}
+.dn .get .pill{background:#fff;color:#0A0A0A}
+.dn .phone{background:#1E1E1E;box-shadow:0 0 0 2px #3a3a3a,0 34px 60px rgba(0,0,0,.6)}
+.dn .phone img{width:100%;height:auto;border-radius:35px}
+.dn .stage2{margin-top:92px}
+.dn .sticker{top:-50px;background:var(--mint);color:#0A0A0A}
+.dn .sticker b{color:#0A0A0A}
+/* the D of the app icon stands behind the phone and slides out from it as you scroll */
+.dee{position:absolute;left:-12%;top:14%;width:136%;aspect-ratio:.96;border-radius:0 50% 50% 0/0 50% 50% 0;background:#fff;transform:translateX(calc((var(--q,.5) - .5)*30%))}
+.slip{position:absolute;z-index:2;padding:.62em .9em .42em;border-radius:16px;background:#fff;color:#0A0A0A;font-size:.95rem;line-height:1.1;white-space:nowrap;box-shadow:0 12px 26px rgba(0,0,0,.45)}
+.slip b{display:block;font-size:1.35em}
+.slip.gave{right:-17%;top:8%;rotate:5deg;background:#DDF3EA}.slip.gave b{color:#0B6B4F}
+.slip.got{left:-19%;bottom:13%;rotate:-5deg;background:#0A0A0A;color:#fff;box-shadow:0 0 0 2px #3a3a3a,0 12px 26px rgba(0,0,0,.45)}
+.tip{margin-top:72px;text-align:center}
+.tip-h{font-size:clamp(1.6rem,7vw,2.4rem);line-height:1.05}
+.tip-say{min-height:2.8em;margin:6px auto 0;max-width:30ch;color:#A3A3A3;text-wrap:balance}
+.tip-net{display:block;margin-top:10px;font-size:clamp(2.6rem,12vw,4.2rem);line-height:1;font-variant-numeric:tabular-nums}
+.tip-net small{display:block;font-size:1rem;line-height:1.3;color:#A3A3A3}
+.tip.owed .tip-net small{color:var(--mint)}
+.tip.owe .tip-net small{color:var(--rust)}
+.beam{--s:clamp(44px,12.6vw,62px);position:relative;height:calc(var(--s)*3.2 + 170px)}
+.ground{position:absolute;left:-15%;right:-15%;top:calc(var(--s)*3.2 + 20px);height:320px;background:#F4F4F4;color:#0A0A0A;transform:rotate(var(--t,0deg));transform-origin:50% 0;transition:transform 1.1s cubic-bezier(.3,1.8,.4,1)}
+.ground i{position:absolute;left:50%;top:-17px;width:34px;height:34px;margin-left:-17px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 9px #000}
+.side{position:absolute;top:30px;left:50%;width:8.6em;font-size:1rem;line-height:1.2;color:#5C5C5C}
+.side b{display:block;font-size:1.5rem;color:#B8450B;font-variant-numeric:tabular-nums}
+.side.l{margin-left:calc(-8.6em - 14px)}
+.side.r{margin-left:14px}
+.side.r b{color:#0B6B4F}
+.debt{position:absolute;left:50%;bottom:100%;width:var(--s);height:var(--s);margin-left:calc(var(--s)/-2);padding:.2em 0 0;border:2px solid #000;border-radius:50%;background:var(--mint);color:#0A0A0A;font-size:clamp(.8rem,3.4vw,1rem);line-height:1.02;font-variant-numeric:tabular-nums;cursor:pointer;-webkit-tap-highlight-color:transparent;translate:calc(var(--x)*var(--s) + var(--e)*32px) calc(var(--y)*var(--s)*-.88);transition:translate .5s var(--bounce),scale .3s var(--out),opacity .3s}
+.debt.l{background:var(--rust)}
+.debt b{display:block;font-size:.86em}
+.debt.go{scale:.2;opacity:0;translate:0 20px}
+.motion .debt{animation:fall .62s cubic-bezier(.5,0,.9,.6)}
+@keyframes fall{0%{transform:translateY(-240px);opacity:0}20%{opacity:1}66%{transform:none}82%{transform:translateY(-14px)}100%{transform:none}}
+@media (hover:hover){.debt:hover{scale:1.08}}
+@media (max-width:359px){.beam{--s:40px}}
+.tip.even .ground i{animation:even .8s var(--out)}
+@keyframes even{40%{transform:scale(1.7)}}
+.low{margin-top:-1px;padding-bottom:56px;background:#F4F4F4;color:#0A0A0A;text-align:center}
+.low :focus-visible,.ground :focus-visible{outline-color:#0A0A0A}
+.tip-go{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.tip-go .pill{border:0;min-height:48px;font-size:1.1rem;cursor:pointer;background:#fff;color:#0A0A0A;box-shadow:0 0 0 2px #0A0A0A,0 7px 0 #0A0A0A}
+.tip-go .pill:active,.tip-go .pill:hover:active{box-shadow:0 0 0 2px #0A0A0A,0 2px 0 #0A0A0A}
+.tip-go .pill.dark{background:#0A0A0A;color:#fff}
+.low .bl-fine{margin-top:26px;color:#5C5C5C}
+.low .shots img{box-shadow:0 0 0 1px rgba(0,0,0,.14),0 18px 34px rgba(0,0,0,.2)}
+@media (min-width:960px){
+  .dn{padding-top:104px;border-radius:64px}
+  .dn .stage2{grid-row:1/span 5;margin-top:0}
+  .tip{margin-top:110px}
+  .low{padding-bottom:80px}
+  .low .shots{margin-top:80px}
+}
+
 /* ---------- what's next + footer ---------- */
 .next{position:relative;padding:88px 0 72px}
-.next-grid{display:grid;gap:40px}
+.next-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
 .next h2{font-size:clamp(2.1rem,11.4vw,4.5rem);line-height:1;letter-spacing:-.01em}
 .next p{margin-top:14px;max-width:32ch;color:var(--soft);text-wrap:pretty}
 .next .pill{margin-top:26px}
-.shelf{order:-1;display:flex;gap:30px;padding-left:6px}
-.slot{position:relative;width:27%;max-width:150px;aspect-ratio:1;border-radius:27%;border:4px dashed rgba(255,243,227,.4);rotate:-7deg;display:grid;place-items:center;color:rgba(255,243,227,.45)}
+.shelf{order:-1;display:flex;gap:clamp(14px,4vw,30px);padding-left:6px}
+.slot{position:relative;width:21%;max-width:150px;aspect-ratio:1;border-radius:27%;border:4px dashed rgba(255,243,227,.4);rotate:-7deg;display:grid;place-items:center;color:rgba(255,243,227,.45)}
 .slot:nth-child(2){rotate:4deg;margin-top:22px}
 .slot:nth-child(3){rotate:-3deg}
+.slot:nth-child(4){rotate:6deg;margin-top:18px}
 .slot svg{width:30%;height:30%}
 .slot.full{display:block;min-width:0;border:0}
 .slot.full img{width:100%;height:100%;border-radius:27%;box-shadow:0 14px 26px rgba(5,2,20,.5)}
@@ -431,7 +494,7 @@ footer{position:relative;padding:48px 0 calc(40px + env(safe-area-inset-bottom))
                 <div class="apps">
                   <button class="real" data-app="real" data-name="Gravity Golf" data-note="Out now" data-to="#gravity-golf" aria-label="Open Gravity Golf"><img src="/assets/gravity-golf-icon.webp" width="192" height="192" alt=""></button><i data-app="star" aria-hidden="true"></i><i data-app="chat" aria-hidden="true"></i>
                   <i data-app="bell" aria-hidden="true"></i><button class="hot" data-app="hot" aria-label="Open the app with a notification"></button><i data-app="heart" aria-hidden="true"></i>
-                  <i data-app="chat" aria-hidden="true"></i><i data-app="bell" aria-hidden="true"></i><button class="real" data-app="real" data-name="Baseline" data-note="Coming soon" data-to="#baseline" aria-label="Open Baseline"><img src="/assets/baseline-icon.webp" width="192" height="192" alt=""></button>
+                  <button class="real" data-app="real" data-name="Dayn" data-note="Coming soon" data-to="#dayn" aria-label="Open Dayn"><img src="/assets/dayn-icon.webp" width="192" height="192" alt=""></button><i data-app="bell" aria-hidden="true"></i><button class="real" data-app="real" data-name="Baseline" data-note="Coming soon" data-to="#baseline" aria-label="Open Baseline"><img src="/assets/baseline-icon.webp" width="192" height="192" alt=""></button>
                   <i data-app="star" aria-hidden="true"></i><i data-app="heart" aria-hidden="true"></i><i data-app="chat" aria-hidden="true"></i>
                 </div>
                 <div class="dock" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -602,6 +665,49 @@ footer{position:relative;padding:48px 0 calc(40px + env(safe-area-inset-bottom))
   <p class="wrap bl-fine">Baseline is not a medical device and does not diagnose anything.</p>
 </section>
 
+<section class="dn" id="dayn" aria-labelledby="dn-title">
+  <div class="wrap gg-grid">
+    <img class="bl-icon" data-rise src="/assets/dayn-icon.webp" width="192" height="192" loading="lazy" alt="Dayn app icon">
+    <h2 id="dn-title" data-words><span class="w"><span>Who</span></span> <span class="w" style="--n:1"><span>owes</span></span><br><span class="w" style="--n:2"><span>whom?</span></span><br><span class="w" style="--n:3"><span><em>Settled.</em></span></span></h2>
+    <p class="gg-lede" data-rise><b>Dayn</b> remembers the money between you and the people you know. Write down what you gave and what you got, and it keeps the balance with each person.</p>
+    <div class="stage2" data-rise>
+      <span class="dee" aria-hidden="true"></span>
+      <div class="phone"><img src="/assets/dayn-home.webp" width="600" height="1298" loading="lazy" decoding="async" alt="Dayn's home screen with sample people: what you are owed, what you owe, and each person's balance."></div>
+      <span class="slip gave" data-d="70" aria-hidden="true">You gave<b>+62,200</b></span><span class="slip got" data-d="-60" aria-hidden="true">You got back<b>−1,000</b></span>
+      <p class="sticker"><b>Coming soon</b>on iPhone</p>
+    </div>
+    <ul class="facts">
+      <li data-rise><svg aria-hidden="true"><use href="#star"/></svg><span><b>One balance for each person,</b> with every entry behind it, in the currencies you use.</span></li>
+      <li data-rise style="--n:1"><svg aria-hidden="true"><use href="#star"/></svg><span><b>The awkward message, written for you.</b> Send a kind reminder on WhatsApp or any way you like.</span></li>
+      <li data-rise style="--n:2"><svg aria-hidden="true"><use href="#star"/></svg><span><b>Your business only:</b> a Face ID lock, no account, no ads and no analytics.</span></li>
+    </ul>
+    <div class="get" data-rise>
+      <a class="pill" href="https://www.instagram.com/madebysirajuddin/"><svg aria-hidden="true" style="width:1em;height:1em"><use href="#ig"/></svg> Follow for launch day</a>
+      <p><a href="/dayn/">Support</a> · <a href="/dayn/privacy/">Privacy</a></p>
+    </div>
+  </div>
+  <div class="tip">
+    <div class="wrap">
+      <p class="tip-h">Keep the ground level.</p>
+      <p class="tip-say" aria-live="polite">Add a few debts and watch it tip. Tap one to settle it.</p>
+      <p class="tip-net"><small></small><span></span></p>
+    </div>
+    <div class="beam"><div class="ground"><i aria-hidden="true"></i><p class="side l">You owe<b></b></p><p class="side r">Owed to you<b></b></p></div></div>
+  </div>
+  <div class="low">
+    <div class="wrap tip-go"><button class="pill" type="button" data-side="l">I got</button><button class="pill" type="button" data-side="r">I gave</button><button class="pill dark" type="button">Settle in full</button></div>
+    <p class="wrap bl-fine">A toy with made-up people and amounts.</p>
+    <ul class="shots" aria-label="Dayn screenshots, with sample people">
+      <li style="--n:0"><img src="/assets/dayn-shot-01.webp" width="600" height="1298" loading="lazy" decoding="async" alt="One person's page: the balance, and every entry with the balance after it."></li>
+      <li style="--n:1"><img src="/assets/dayn-shot-02.webp" width="600" height="1298" loading="lazy" decoding="async" alt="Adding an entry: I gave 1,800 to Rahul, with a keypad and what Rahul owes after it."></li>
+      <li style="--n:2"><img src="/assets/dayn-shot-03.webp" width="600" height="1298" loading="lazy" decoding="async" alt="A reminder ready to send on WhatsApp, with the full history as a picture."></li>
+      <li style="--n:3"><img src="/assets/dayn-shot-04.webp" width="600" height="1298" loading="lazy" decoding="async" alt="The home screen in dark, with due and overdue dates."></li>
+      <li style="--n:4"><img src="/assets/dayn-shot-05.webp" width="600" height="1298" loading="lazy" decoding="async" alt="Insights: what was lent and what came back this year, and what is owed month by month."></li>
+    </ul>
+    <p class="wrap bl-fine">Dayn Pro, one payment with no subscription, adds the full history picture, due dates, Insights, widgets, iCloud sync and more.</p>
+  </div>
+</section>
+
 <section class="next" aria-labelledby="next-title">
   <div class="wrap next-grid">
     <div>
@@ -612,6 +718,7 @@ footer{position:relative;padding:48px 0 calc(40px + env(safe-area-inset-bottom))
     <div class="shelf">
       <a class="slot full" data-rise data-d="-8" href="#gravity-golf" aria-label="Gravity Golf, out now"><img src="/assets/gravity-golf-icon.webp" width="192" height="192" loading="lazy" alt=""></a>
       <a class="slot full" data-rise style="--n:1" data-d="12" href="#baseline" aria-label="Baseline, coming soon"><img src="/assets/baseline-icon.webp" width="192" height="192" loading="lazy" alt=""></a>
+      <a class="slot full" data-rise style="--n:2" data-d="-8" href="#dayn" aria-label="Dayn, coming soon"><img src="/assets/dayn-icon.webp" width="192" height="192" loading="lazy" alt=""></a>
       <div class="slot" data-d="-16" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#star"/></svg><i></i></div>
     </div>
   </div>
@@ -621,7 +728,7 @@ footer{position:relative;padding:48px 0 calc(40px + env(safe-area-inset-bottom))
 <footer>
   <div class="wrap foot">
     <p class="hello"><b data-words><span class="w"><span>Say</span></span> <span class="w" style="--n:1"><span>hello.</span></span></b><a href="mailto:hello@madebysirajuddin.com">hello@madebysirajuddin.com</a></p>
-    <p class="links"><a href="https://www.instagram.com/madebysirajuddin/">Instagram</a><a href="/gravity-golf/">Gravity Golf support</a><a href="/gravity-golf/privacy/">Gravity Golf privacy</a><a href="/baseline/">Baseline support</a><a href="/baseline/privacy/">Baseline privacy</a></p>
+    <p class="links"><a href="https://www.instagram.com/madebysirajuddin/">Instagram</a><a href="/gravity-golf/">Gravity Golf support</a><a href="/gravity-golf/privacy/">Gravity Golf privacy</a><a href="/baseline/">Baseline support</a><a href="/baseline/privacy/">Baseline privacy</a><a href="/dayn/">Dayn support</a><a href="/dayn/privacy/">Dayn privacy</a></p>
     <div class="fine">
       <p>This site uses no cookies, no analytics and no trackers.</p>
       <p>© 2026 Mohammed Sirajuddin. Apple, the Apple logo, iPhone and Apple Watch are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
@@ -854,13 +961,53 @@ footer{position:relative;padding:48px 0 calc(40px + env(safe-area-inset-bottom))
     if (days > 0) $('.bl .sticker b').textContent = days === 1 ? 'Out tomorrow' : `${days} days to go`;
   })();
 
+  /* ---- Dayn toy: every debt is a weight on the ground, and the ground tips to the heavier side ---- */
+  (() => {
+    const box = $('.tip'), ground = $('.ground', box), say = $('.tip-say', box), net = $('.tip-net span', box), word = $('.tip-net small', box), [full, ...add] = $$('.tip-go button').reverse();
+    // name, what for, amount
+    const pool = [['Rahul', 'dinner', 120], ['Nisha', 'groceries', 85], ['Imran', 'taxi', 40], ['Deepa', 'cinema tickets', 60], ['Farhan', 'petrol', 95], ['Sara', 'coffee', 25], ['Omar', 'football', 35], ['Aisha', 'a birthday gift', 70], ['Bilal', 'lunch', 45], ['Meera', 'train tickets', 110], ['Hana', 'books', 55], ['Yusuf', 'concert tickets', 130]];
+    // a pyramid on each side: three, two, one
+    const spots = [[0, 0], [1, 0], [2, 0], [.5, 1], [1.5, 1], [1, 2]], debts = [];
+    let next = 0;
+    const lay = () => {
+      const sum = { l: 0, r: 0 }, n = { l: 0, r: 0 };
+      for (const d of debts) { const [x, y] = spots[n[d.side]++], k = d.side === 'l' ? -1 : 1; sum[d.side] += d.amount; d.el.style.setProperty('--x', k * (x + .5)); d.el.style.setProperty('--e', k); d.el.style.setProperty('--y', y); }
+      const b = sum.r - sum.l, most = Math.min(12, Math.atan(96 / (box.clientWidth / 2)) * 57.3);
+      ground.style.setProperty('--t', (most * Math.tanh(b / 130)).toFixed(2) + 'deg');
+      net.textContent = Math.abs(b); word.textContent = b > 0 ? 'Owed to you' : b < 0 ? 'You owe' : debts.length ? 'Even' : 'All settled';
+      $('.side.l b', box).textContent = sum.l; $('.side.r b', box).textContent = sum.r;
+      box.classList.toggle('owed', b > 0); box.classList.toggle('owe', b < 0); box.classList.toggle('even', !b);
+    };
+    const settle = d => { if (!debts.includes(d)) return; debts.splice(debts.indexOf(d), 1); d.el.disabled = true; d.el.classList.add('go'); setTimeout(() => d.el.remove(), still ? 0 : 320); lay(); beep(660, .15); };
+    const put = side => {
+      if (debts.filter(d => d.side === side).length === spots.length) { say.textContent = 'That side is full. Tap someone to settle.'; return; }
+      while (debts.some(d => d.name === pool[next % pool.length][0])) next++;
+      const [name, what, amount] = pool[next++ % pool.length], el = document.createElement('button'), d = { name, amount, side, el };
+      el.type = 'button'; el.className = 'debt ' + side; el.innerHTML = `<b>${name.slice(0, 2)}</b>${amount}`;
+      el.setAttribute('aria-label', side === 'r' ? `${name} owes you ${amount} for ${what}. Settle.` : `You owe ${name} ${amount} for ${what}. Settle.`);
+      el.addEventListener('click', e => {
+        settle(d); say.textContent = debts.length ? `Settled with ${name}.` : `Settled with ${name}. Nobody owes anybody.`;
+        if (!e.detail) (debts.at(-1)?.el || add[0]).focus({ preventScroll: true });
+      });
+      debts.push(d); ground.append(el); lay(); beep(side === 'r' ? 440 : 220, .1);
+      return side === 'r' ? `You paid for ${name}'s ${what}: ${amount}.`.replace("'s a ", "'s ") : `${name} paid for your ${what}: ${amount}.`.replace('your a ', 'your ');
+    };
+    add.forEach(b => b.addEventListener('click', () => { const t = put(b.dataset.side); if (t) say.textContent = t; }));
+    full.addEventListener('click', () => { say.textContent = debts.length ? 'All settled. Nobody owes anybody.' : 'Already level. Add a debt first.'; [...debts].forEach((d, k) => still ? settle(d) : setTimeout(settle, k * 90, d)); });
+    lay();
+    // the first few fall in when the toy comes on screen
+    const begin = () => ['r', 'l', 'r', 'r'].forEach((side, k) => still ? put(side) : setTimeout(put, k * 260, side));
+    if (io && !still) { const see = new IntersectionObserver(([e]) => { if (e.isIntersecting) { see.disconnect(); begin(); } }, { threshold: .4 }); see.observe($('.beam', box)); } else begin();
+    addEventListener('resize', lay);
+  })();
+
   if (still) return;
 
   /* ---- depth: starfield, tilt, scroll-driven scenes ---- */
-  const sky = $('#sky'), sx = sky.getContext('2d'), stage = $('.stage'), band = $('.band'), story = $('.story'), gg = $('.gg'), stage2 = $('.stage2'), ghost = $('.ghost'), bl = $('.bl'), stage3 = $('.stage2', bl), rows = $$('.shots').map(el => ({ el })), dot = $('.dot');
+  const sky = $('#sky'), sx = sky.getContext('2d'), stage = $('.stage'), band = $('.band'), story = $('.story'), gg = $('.gg'), stage2 = $('.stage2'), ghost = $('.ghost'), bl = $('.bl'), stage3 = $('.stage2', bl), dn = $('.dn'), stage4 = $('.stage2', dn), rows = $$('.shots').map(el => ({ el })), dot = $('.dot');
   const wide = matchMedia('(min-width:960px)');
-  const zones = { hero: { el: hero }, story: { el: story }, gg: { el: gg }, bl: { el: bl }, next: { el: $('.next') } };
-  const bits = $$('[data-d]').map(el => ({ el, d: +el.dataset.d, z: zones[el.closest('.hero') ? 'hero' : el.closest('.gg') ? 'gg' : el.closest('.bl') ? 'bl' : 'next'] }));
+  const zones = { hero: { el: hero }, story: { el: story }, gg: { el: gg }, bl: { el: bl }, dn: { el: dn }, next: { el: $('.next') } };
+  const bits = $$('[data-d]').map(el => ({ el, d: +el.dataset.d, z: zones[el.closest('.hero') ? 'hero' : el.closest('.gg') ? 'gg' : el.closest('.bl') ? 'bl' : el.closest('.dn') ? 'dn' : 'next'] }));
   const acts = $$('[data-in]', story).map(el => ({ el, i: el.dataset.in.split(',').map(Number), o: el.dataset.out && el.dataset.out.split(',').map(Number), back: el.dataset.ease === 'back' }));
   let vw = 0, vh = 0, sy = 0, dawn = 0, last = scrollY, vel = 0, stars = [], shoot = null, due = 2500, boost = 0, lastP = -1, mx = -99, my = -99, dx = -99, dy = -99, big = false, mouse = false, steer = false;
   const tilt = { x: 0, y: 0 }, aim = { x: 0, y: 0 };
@@ -926,6 +1073,7 @@ footer{position:relative;padding:48px 0 calc(40px + env(safe-area-inset-bottom))
       ghost.style.transform = `translate3d(${(-q * 55).toFixed(2)}%,0,0)`;
     }
     if (seen(zones.bl)) { const q = through(zones.bl); lean(stage3, q); bl.style.setProperty('--q', q.toFixed(3)); }
+    if (seen(zones.dn)) { const q = through(zones.dn); lean(stage4, q); dn.style.setProperty('--q', q.toFixed(3)); }
     if (wide.matches) for (const z of rows) z.el.style.setProperty('--q', outCubic(clamp((sy + vh * .9 - z.top) / (vh * .55))).toFixed(3));
     if (mouse) { dx = lerp(dx, mx, .22); dy = lerp(dy, my, .22); dot.style.transform = `translate3d(${dx.toFixed(1)}px,${dy.toFixed(1)}px,0) scale(${big ? 3.4 : 1})`; dot.style.opacity = big ? .35 : .9; }
   };
