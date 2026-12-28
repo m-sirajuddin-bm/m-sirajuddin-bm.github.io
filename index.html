@@ -370,10 +370,10 @@ h1{margin-top:10px;font-size:clamp(2.4rem,12.6vw,5rem);line-height:1;letter-spac
 .dn .sticker b{color:#0A0A0A}
 /* the D of the app icon stands behind the phone and slides out from it as you scroll */
 .dee{position:absolute;left:-12%;top:14%;width:136%;aspect-ratio:.96;border-radius:0 50% 50% 0/0 50% 50% 0;background:#fff;transform:translateX(calc((var(--q,.5) - .5)*30%))}
-.slip{position:absolute;z-index:2;padding:.62em .9em .42em;border-radius:16px;background:#fff;color:#0A0A0A;font-size:.95rem;line-height:1.1;white-space:nowrap;box-shadow:0 12px 26px rgba(0,0,0,.45)}
+.slip{position:absolute;z-index:2;padding:.62em .9em .42em;border-radius:16px;background:#fff;color:#0A0A0A;font-size:.8rem;line-height:1.1;white-space:nowrap;box-shadow:0 12px 26px rgba(0,0,0,.45)}
 .slip b{display:block;font-size:1.35em}
-.slip.gave{right:-17%;top:8%;rotate:5deg;background:#DDF3EA}.slip.gave b{color:#0B6B4F}
-.slip.got{left:-19%;bottom:13%;rotate:-5deg;background:#0A0A0A;color:#fff;box-shadow:0 0 0 2px #3a3a3a,0 12px 26px rgba(0,0,0,.45)}
+.slip.gave{right:-17%;top:15%;rotate:5deg;background:#DDF3EA}.slip.gave b{color:#0B6B4F}
+.slip.got{left:-19%;bottom:11%;rotate:-5deg;background:#0A0A0A;color:#fff;box-shadow:0 0 0 2px #3a3a3a,0 12px 26px rgba(0,0,0,.45)}
 .tip{margin-top:72px;text-align:center}
 .tip-h{font-size:clamp(1.6rem,7vw,2.4rem);line-height:1.05}
 .tip-say{min-height:2.8em;margin:6px auto 0;max-width:30ch;color:#A3A3A3;text-wrap:balance}
@@ -410,6 +410,7 @@ h1{margin-top:10px;font-size:clamp(2.4rem,12.6vw,5rem);line-height:1;letter-spac
 @media (min-width:960px){
   .dn{padding-top:104px;border-radius:64px}
   .dn .stage2{grid-row:1/span 5;margin-top:0}
+  .slip{font-size:.95rem}
   .tip{margin-top:110px}
   .low{padding-bottom:80px}
   .low .shots{margin-top:80px}
@@ -672,8 +673,8 @@ footer{position:relative;padding:48px 0 calc(40px + env(safe-area-inset-bottom))
     <p class="gg-lede" data-rise><b>Dayn</b> remembers the money between you and the people you know. Write down what you gave and what you got, and it keeps the balance with each person.</p>
     <div class="stage2" data-rise>
       <span class="dee" aria-hidden="true"></span>
-      <div class="phone"><img src="/assets/dayn-home.webp" width="600" height="1298" loading="lazy" decoding="async" alt="Dayn's home screen with sample people: what you are owed, what you owe, and each person's balance."></div>
-      <span class="slip gave" data-d="70" aria-hidden="true">You gave<b>+62,200</b></span><span class="slip got" data-d="-60" aria-hidden="true">You got back<b>−1,000</b></span>
+      <div class="phone"><img src="/assets/dayn-home.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Dayn's home screen with sample people: what you are owed, what you owe, and each person's balance."></div>
+      <span class="slip gave" data-d="10" aria-hidden="true">You gave<b>+62,200</b></span><span class="slip got" data-d="-6" aria-hidden="true">You got back<b>−1,000</b></span>
       <p class="sticker"><b>Coming soon</b>on iPhone</p>
     </div>
     <ul class="facts">
@@ -698,11 +699,11 @@ footer{position:relative;padding:48px 0 calc(40px + env(safe-area-inset-bottom))
     <div class="wrap tip-go"><button class="pill" type="button" data-side="l">I got</button><button class="pill" type="button" data-side="r">I gave</button><button class="pill dark" type="button">Settle in full</button></div>
     <p class="wrap bl-fine">A toy with made-up people and amounts.</p>
     <ul class="shots" aria-label="Dayn screenshots, with sample people">
-      <li style="--n:0"><img src="/assets/dayn-shot-01.webp" width="600" height="1298" loading="lazy" decoding="async" alt="One person's page: the balance, and every entry with the balance after it."></li>
-      <li style="--n:1"><img src="/assets/dayn-shot-02.webp" width="600" height="1298" loading="lazy" decoding="async" alt="Adding an entry: I gave 1,800 to Rahul, with a keypad and what Rahul owes after it."></li>
-      <li style="--n:2"><img src="/assets/dayn-shot-03.webp" width="600" height="1298" loading="lazy" decoding="async" alt="A reminder ready to send on WhatsApp, with the full history as a picture."></li>
-      <li style="--n:3"><img src="/assets/dayn-shot-04.webp" width="600" height="1298" loading="lazy" decoding="async" alt="The home screen in dark, with due and overdue dates."></li>
-      <li style="--n:4"><img src="/assets/dayn-shot-05.webp" width="600" height="1298" loading="lazy" decoding="async" alt="Insights: what was lent and what came back this year, and what is owed month by month."></li>
+      <li style="--n:0"><img src="/assets/dayn-shot-01.webp" width="600" height="1304" loading="lazy" decoding="async" alt="One person's page in dark: the balance, and every entry with the balance after it."></li>
+      <li style="--n:1"><img src="/assets/dayn-shot-02.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Adding an entry: I gave 450 to Imran for train tickets, with a keypad and what Imran owes after it."></li>
+      <li style="--n:2"><img src="/assets/dayn-shot-03.webp" width="600" height="1304" loading="lazy" decoding="async" alt="A reminder to Farhan in dark, ready to send on WhatsApp, with the full history as a picture."></li>
+      <li style="--n:3"><img src="/assets/dayn-shot-04.webp" width="600" height="1304" loading="lazy" decoding="async" alt="The home screen with one amount overdue and one due on 1 January."></li>
+      <li style="--n:4"><img src="/assets/dayn-shot-05.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Insights in dark: what was lent and what came back this year, and what is owed month by month."></li>
     </ul>
     <p class="wrap bl-fine">Dayn Pro, one payment with no subscription, adds the full history picture, due dates, Insights, widgets, iCloud sync and more.</p>
   </div>
