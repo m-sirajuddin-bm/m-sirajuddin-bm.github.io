@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Baseline · Your day, against your own usual. Coming soon to iPhone and Apple Watch</title>
+<meta name="description" content="Baseline turns the Apple Health data on your iPhone into five daily scores (Recovery, Sleep, Strain, Stress and Energy), each shown against your own usual. Worked out on your iPhone, with no account, no ads and no analytics. Coming soon.">
+<meta name="theme-color" content="#0F1D18">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://madebysirajuddin.com/apps/baseline/">
+<meta property="og:url" content="https://madebysirajuddin.com/apps/baseline/">
+<meta property="og:image" content="https://madebysirajuddin.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Things you can tap, click &amp; play. Mobile apps, websites and games by Sirajuddin.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="madebysirajuddin">
+<meta property="og:title" content="Baseline">
+<meta property="og:description" content="Your day, against your own usual. Five daily scores from your Apple Health data. Coming soon to iPhone and Apple Watch.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/baloo2-extrabold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="app-page t-bl">
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="dawnsky" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="244 183 653 653"><mask id="logo-cut"><rect x="244" y="183" width="653" height="653" fill="#fff"/><circle cx="800" cy="280" r="91"/></mask><rect x="250" y="250" width="580" height="580" rx="132" fill="#FFF3E3" mask="url(#logo-cut)"/><path transform="translate(402.24 676) scale(.56 -.56)" fill="#1B1340" d="M462 145Q462 69 404.5 26Q347-17 237-17Q152-17 97.5 7.5Q43 32 43 84Q43 108 53 125Q63 142 77 152Q106 136 143.5 123.5Q181 111 230 111Q294 111 294 144Q294 158 282 166Q270 174 242 179L212 185Q126 202 83 239Q40 276 40 343Q40 418 101 460Q162 502 260 502Q309 502 349.5 492.5Q390 483 414 462.5Q438 442 438 410Q438 388 429.5 371Q421 354 408 343Q397 350 373.5 357Q350 364 323 369Q296 374 275 374Q242 374 224 366.5Q206 359 206 343Q206 332 216 325Q226 318 254 312L285 305Q381 283 421.5 244.5Q462 206 462 145Z"/><circle cx="800" cy="280" r="65" fill="#FF6B4A"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12C7.2 11.1 11.1 7.2 12 0Z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4"><rect x="2.7" y="2.7" width="18.6" height="18.6" rx="5.6"/><circle cx="12" cy="12" r="4.3"/></g><circle cx="17.4" cy="6.6" r="1.5" fill="currentColor"/></symbol>
+</svg>
+<header class="wrap">
+  <nav class="top" aria-label="Main">
+    <a class="brand" href="/" aria-label="madebysirajuddin, all apps"><svg aria-hidden="true"><use href="#logo"/></svg><span>madebysirajuddin</span></a>
+    <a class="pill sm" href="https://www.instagram.com/madebysirajuddin/"><svg aria-hidden="true" style="width:1em;height:1em"><use href="#ig"/></svg> Follow for launch day</a>
+  </nav>
+</header>
+
+<main>
+<section class="bl" id="baseline" aria-labelledby="bl-title" data-launch="">
+  <div class="wrap gg-grid">
+    <h1 class="name" data-rise><img src="/assets/baseline-icon.webp" width="192" height="192" alt="">Baseline</h1>
+    <h2 id="bl-title" data-words><span class="w"><span>Your</span></span> <span class="w" style="--n:1"><span>day,</span></span><br><span class="w" style="--n:2"><span>against</span></span> <span class="w" style="--n:3"><span>your</span></span><br><span class="w" style="--n:4"><span><em>own</em></span></span> <span class="w" style="--n:5"><span><em>usual.</em></span></span></h2>
+    <p class="gg-lede" data-rise><b>Baseline</b> turns the Apple Health data on your iPhone into five daily scores, each shown against your own usual.</p>
+    <div class="stage2" data-rise>
+      <span class="dawn" aria-hidden="true"></span>
+      <div class="phone"><img src="/assets/baseline-today.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Baseline's Today screen: Recovery 91, Sleep 82, Strain 9, Energy 85 and Stress 31, each with a marker for the usual."></div>
+      <img class="watch" data-d="-36" src="/assets/baseline-watch.webp" width="312" height="372" loading="lazy" decoding="async" alt="Baseline on Apple Watch: Recovery 91, 27 points above usual.">
+      <p class="sticker"><b>Coming soon</b>iPhone &amp; Apple Watch</p>
+    </div>
+    <ul class="facts">
+      <li data-rise><svg aria-hidden="true"><use href="#star"/></svg><span><b>Five daily scores:</b> Recovery, Sleep, Strain, Stress and Energy.</span></li>
+      <li data-rise style="--n:1"><svg aria-hidden="true"><use href="#star"/></svg><span><b>Measured against your own usual,</b> from the data your Apple Watch already records.</span></li>
+      <li data-rise style="--n:2"><svg aria-hidden="true"><use href="#star"/></svg><span><b>Private by design:</b> worked out on your iPhone, with no account, no ads and no analytics.</span></li>
+    </ul>
+    <div class="get" data-rise>
+      <a class="pill" href="https://www.instagram.com/madebysirajuddin/"><svg aria-hidden="true" style="width:1em;height:1em"><use href="#ig"/></svg> Follow for launch day</a>
+      <p><a href="/baseline/">Support</a> · <a href="/baseline/privacy/">Privacy</a></p>
+    </div>
+  </div>
+  <div class="wrap"><div class="toy" data-rise>
+    <p class="toy-h"><b>Try it.</b>How did you sleep last night?</p>
+    <label class="toy-in"><input type="range" min="4" max="9" step="0.25" value="7.5" aria-label="Hours of sleep"><output></output></label>
+    <ul class="toy-rows">
+      <li data-a="30" data-b="64" data-u="64" style="--c:#026E30;--u:64"><span>Recovery</span><b></b><i><u></u></i><small></small></li>
+      <li data-a="38" data-b="58" data-u="70" style="--c:#015FB7;--u:70"><span>Sleep</span><b></b><i><u></u></i><small></small></li>
+      <li data-a="34" data-b="60" data-u="72" style="--c:#8523C8;--u:72"><span>Energy</span><b></b><i><u></u></i><small></small></li>
+      <li data-a="62" data-b="-38" data-u="41" style="--c:#076A79;--u:41"><span>Stress</span><b></b><i><u></u></i><small></small></li>
+    </ul>
+    <p class="bl-fine">A toy with made-up numbers. The app works yours out from Apple Health.</p>
+  </div></div>
+  <ul class="shots" aria-label="Baseline screenshots">
+    <li style="--n:0"><img src="/assets/baseline-shot-01.webp" width="600" height="1304" loading="lazy" decoding="async" alt="The Recovery page: 91, Ready, with each input shown against the usual."></li>
+    <li style="--n:1"><img src="/assets/baseline-shot-02.webp" width="600" height="1304" loading="lazy" decoding="async" alt="The Sleep page: 82, Fair, with last night's stages."></li>
+    <li style="--n:2"><img src="/assets/baseline-shot-03.webp" width="600" height="1304" loading="lazy" decoding="async" alt="The Energy page: the day's curve and what has used energy since waking."></li>
+    <li style="--n:3"><img src="/assets/baseline-shot-04.webp" width="600" height="1304" loading="lazy" decoding="async" alt="The Training tab: recent workouts and trends."></li>
+    <li style="--n:4"><img src="/assets/baseline-shot-05.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Baseline widgets on the Home Screen."></li>
+  </ul>
+  <p class="wrap bl-fine">Baseline is not a medical device and does not diagnose anything.</p>
+  <div class="wrap more">
+    <h2 data-words><span class="w"><span>Five</span></span> <span class="w" style="--n:1"><span>scores,</span></span><br><span class="w" style="--n:2"><span><em>every</em></span></span> <span class="w" style="--n:3"><span><em>day.</em></span></span></h2>
+    <p data-rise>Baseline turns the Apple Health data on your iPhone into five daily scores, each shown against your own usual.</p>
+    <ul class="tiles" style="--cols:3">
+      <li data-rise><b>Recovery</b><span>Each input shown against your usual.</span></li>
+      <li data-rise style="--n:1"><b>Sleep</b><span>With last night's stages.</span></li>
+      <li data-rise style="--n:2"><b>Strain</b><span>Shown against your own usual.</span></li>
+      <li data-rise><b>Stress</b><span>Shown against your own usual.</span></li>
+      <li data-rise style="--n:1"><b>Energy</b><span>The day's curve, and what has used energy since waking.</span></li>
+      <li data-rise style="--n:2"><b>On your wrist</b><span>For iPhone and Apple Watch, with widgets on the Home Screen.</span></li>
+    </ul>
+  </div>
+  <div class="wrap more">
+    <h2 data-words><span class="w"><span>Yours,</span></span> <span class="w" style="--n:1"><span>and</span></span><br><span class="w" style="--n:2"><span><em>only</em></span></span> <span class="w" style="--n:3"><span><em>yours.</em></span></span></h2>
+    <ul class="tiles" style="--cols:3">
+      <li data-rise><b>Worked out on your iPhone</b><span>Everything is worked out on your iPhone, from the data your Apple Watch already records.</span></li>
+      <li data-rise style="--n:1"><b>Nothing is sent to us</b><span>Your Health data stays on your iPhone and Apple Watch. <a href="/baseline/privacy/">Read the privacy policy</a>.</span></li>
+      <li data-rise style="--n:2"><b>No strings</b><span>No account, no ads and no analytics.</span></li>
+    </ul>
+  </div>
+  <div class="wrap end">
+    <img class="ico" data-rise src="/assets/baseline-icon.webp" width="192" height="192" loading="lazy" alt="">
+    <h2 data-words><span class="w"><span>Out</span></span> <span class="w" style="--n:1"><span><em>soon.</em></span></span></h2>
+    <p data-rise>Baseline is coming to iPhone and Apple Watch. Follow on Instagram to hear on launch day.</p>
+    <div data-rise><a class="pill" href="https://www.instagram.com/madebysirajuddin/"><svg aria-hidden="true" style="width:1em;height:1em"><use href="#ig"/></svg> Follow for launch day</a></div>
+    <p class="sub" data-rise><a href="/baseline/">Support</a> · <a href="/baseline/privacy/">Privacy</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p class="hello"><b data-words><span class="w"><span>Say</span></span> <span class="w" style="--n:1"><span>hello.</span></span></b><a href="mailto:hello@madebysirajuddin.com">hello@madebysirajuddin.com</a></p>
+    <ul class="sites">
+      <li><a href="/apps/gravity-golf/">Gravity Golf</a><a href="/gravity-golf/">Support</a><a href="/gravity-golf/privacy/">Privacy</a></li>
+      <li><a href="/apps/baseline/">Baseline</a><a href="/baseline/">Support</a><a href="/baseline/privacy/">Privacy</a></li>
+      <li><a href="/apps/dayn/">Dayn</a><a href="/dayn/">Support</a><a href="/dayn/privacy/">Privacy</a></li>
+      <li><a href="/apps/dont-bend/">Don't Bend</a><a href="/dont-bend/">Support</a><a href="/dont-bend/privacy/">Privacy</a></li>
+    </ul>
+    <p class="links"><a href="/">All apps</a><a href="https://www.instagram.com/madebysirajuddin/">Instagram</a></p>
+    <div class="fine">
+      <p>This site uses no cookies, no analytics and no trackers.</p>
+      <p>© 2026 Mohammed Sirajuddin. Apple, the Apple logo, iPhone and Apple Watch are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+    </div>
+  </div>
+</footer>
+<i class="dot" aria-hidden="true"></i>
+<div class="cta-bar">
+  <img src="/assets/baseline-icon.webp" width="192" height="192" alt="">
+  <p>Baseline<span>Coming soon · iPhone &amp; Apple Watch</span></p>
+  <a class="pill sm" href="https://www.instagram.com/madebysirajuddin/" aria-label="Follow on Instagram for launch day"><svg aria-hidden="true" style="width:1em;height:1em"><use href="#ig"/></svg> Follow</a>
+</div>
+<script src="/assets/site.js"></script>
+</body>
+</html>
