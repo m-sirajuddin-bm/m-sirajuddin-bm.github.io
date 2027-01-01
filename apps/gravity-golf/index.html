@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gravity Golf: Planet Putt · Mini golf in space, for iPhone</title>
+<meta name="description" content="Gravity Golf: Planet Putt is mini golf in space. Pull back, let go, and curve the ball around planets into the cup. 100 hand-made holes in 5 worlds and a new Daily Hole every day. Free to start on iPhone.">
+<meta name="theme-color" content="#1B1340">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://madebysirajuddin.com/apps/gravity-golf/">
+<meta property="og:url" content="https://madebysirajuddin.com/apps/gravity-golf/">
+<meta property="og:image" content="https://madebysirajuddin.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Things you can tap, click &amp; play. Mobile apps, websites and games by Sirajuddin.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="madebysirajuddin">
+<meta property="og:title" content="Gravity Golf: Planet Putt">
+<meta property="og:description" content="Golf, but the course is in orbit. 100 hand-made holes and a new Daily Hole every day. Free to start on iPhone.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/baloo2-extrabold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="app-page t-gg">
+<div class="glow" aria-hidden="true"></div>
+<canvas id="sky" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="244 183 653 653"><mask id="logo-cut"><rect x="244" y="183" width="653" height="653" fill="#fff"/><circle cx="800" cy="280" r="91"/></mask><rect x="250" y="250" width="580" height="580" rx="132" fill="#FFF3E3" mask="url(#logo-cut)"/><path transform="translate(402.24 676) scale(.56 -.56)" fill="#1B1340" d="M462 145Q462 69 404.5 26Q347-17 237-17Q152-17 97.5 7.5Q43 32 43 84Q43 108 53 125Q63 142 77 152Q106 136 143.5 123.5Q181 111 230 111Q294 111 294 144Q294 158 282 166Q270 174 242 179L212 185Q126 202 83 239Q40 276 40 343Q40 418 101 460Q162 502 260 502Q309 502 349.5 492.5Q390 483 414 462.5Q438 442 438 410Q438 388 429.5 371Q421 354 408 343Q397 350 373.5 357Q350 364 323 369Q296 374 275 374Q242 374 224 366.5Q206 359 206 343Q206 332 216 325Q226 318 254 312L285 305Q381 283 421.5 244.5Q462 206 462 145Z"/><circle cx="800" cy="280" r="65" fill="#FF6B4A"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.9 7.2 4.8 11.1 12 12-7.2.9-11.1 4.8-12 12-.9-7.2-4.8-11.1-12-12C7.2 11.1 11.1 7.2 12 0Z"/></symbol>
+</svg>
+<header class="wrap">
+  <nav class="top" aria-label="Main">
+    <a class="brand" href="/" aria-label="madebysirajuddin, all apps"><svg aria-hidden="true"><use href="#logo"/></svg><span>madebysirajuddin</span></a>
+    <a class="badge sm" href="https://apps.apple.com/app/id6840599337"><img src="/assets/app-store-badge.svg" width="132" height="44" alt="Download on the App Store"></a>
+  </nav>
+</header>
+
+<main>
+<section class="gg" id="gravity-golf" aria-labelledby="gg-title">
+  <div class="ghost" aria-hidden="true">Gravity Golf &nbsp; Gravity Golf &nbsp; Gravity Golf</div>
+  <div class="wrap gg-grid">
+    <h1 class="name" data-rise><img src="/assets/gravity-golf-icon.webp" width="192" height="192" alt="">Gravity Golf: Planet Putt</h1>
+    <h2 id="gg-title" data-words><span class="w"><span>Golf,</span></span> <span class="w" style="--n:1"><span>but</span></span><br><span class="w" style="--n:2"><span>the</span></span> <span class="w" style="--n:3"><span>course</span></span><br><span class="w" style="--n:4"><span>is</span></span> <span class="w" style="--n:5"><span><em>in</em></span></span> <span class="w" style="--n:6"><span><em>orbit.</em></span></span></h2>
+    <p class="gg-lede" data-rise><b>Mini golf in space.</b> Every planet pulls on your ball. Pull back, let go, and curve it around planets into the cup.</p>
+    <div class="stage2" data-rise>
+      <span class="orbit" aria-hidden="true"></span>
+      <span class="planet p-amber" data-d="60" aria-hidden="true"></span><span class="planet p-sky" data-d="-110" aria-hidden="true"></span><span class="planet p-cherry" data-d="150" aria-hidden="true"></span>
+      <div class="phone"><video controls muted loop playsinline preload="none" width="540" height="1170" poster="/assets/gravity-golf-poster.webp" aria-label="Gravity Golf gameplay: the ball curves around planets for a hole in one"><source src="/assets/gravity-golf.mp4" type="video/mp4"></video></div>
+      <p class="sticker"><b>Out now!</b>on iPhone</p>
+    </div>
+    <ul class="facts">
+      <li data-rise><svg aria-hidden="true"><use href="#star"/></svg><span><b>100 hand-made holes</b> in 5 worlds: moving moons, black holes and wormholes.</span></li>
+      <li data-rise style="--n:1"><svg aria-hidden="true"><use href="#star"/></svg><span><b>A new Daily Hole</b> every day, the same for everyone.</span></li>
+      <li data-rise style="--n:2"><svg aria-hidden="true"><use href="#star"/></svg><span><b>Free to start</b> with World 1 and the Daily Hole. Pro unlocks the rest for US$2.99, once.</span></li>
+    </ul>
+    <div class="get" data-rise>
+      <a class="badge" href="https://apps.apple.com/app/id6840599337"><img src="/assets/app-store-badge.svg" width="168" height="56" alt="Download on the App Store"></a>
+      <p><a href="/gravity-golf/">Support</a> · <a href="/gravity-golf/privacy/">Privacy</a></p>
+    </div>
+  </div>
+  <div class="wrap hole" data-rise>
+    <p class="hole-h">Go on, try a shot.</p>
+    <p class="hole-say" aria-live="polite">Drag back anywhere, then let go.</p>
+    <canvas role="img" aria-label="A mini golf hole in space: a ball, a planet in the way and a flag. Drag to shoot, or use the Show me button."></canvas>
+    <button class="pill cream" type="button">Show me</button>
+    <button class="pill hole-share" type="button" hidden>Share</button>
+    <p class="hole-opts"><button class="hole-snd" type="button" aria-pressed="false">Sound off</button><button class="hole-tilt" type="button" hidden>Turn on tilt</button></p>
+  </div>
+  <ul class="shots" aria-label="Gravity Golf screenshots">
+    <li style="--n:0"><img src="/assets/shot-01.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Level 20, Asteroid Alley. Caption: Pull back. Let go. Curve it in."></li>
+    <li style="--n:1"><img src="/assets/shot-02.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Level 36, Moon Slalom. Caption: Time your shot through orbiting moons."></li>
+    <li style="--n:2"><img src="/assets/shot-03.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Level 62, Through the Wall. Caption: Black holes, pushers and wormholes."></li>
+    <li style="--n:3"><img src="/assets/shot-04.webp" width="600" height="1304" loading="lazy" decoding="async" alt="A hole in one with three stars. Caption: Earn stars and stickers on every hole."></li>
+    <li style="--n:4"><img src="/assets/shot-05.webp" width="600" height="1304" loading="lazy" decoding="async" alt="The home screen with five worlds. Caption: Free: World 1 and a new Daily Hole every day."></li>
+  </ul>
+  <div class="wrap more">
+    <h2 data-words><span class="w"><span>Five</span></span> <span class="w" style="--n:1"><span>worlds.</span></span><br><span class="w" style="--n:2"><span>One</span></span> <span class="w" style="--n:3"><span><em>hundred</em></span></span> <span class="w" style="--n:4"><span><em>holes.</em></span></span></h2>
+    <p data-rise>Every hole is made by hand. The straight shot almost never works: read the gravity, bend the shot and sink it in as few strokes as you can.</p>
+    <ul class="tiles" style="--cols:3">
+      <li data-rise><b>Planets</b><span>World 1. Free to play.</span></li>
+      <li data-rise style="--n:1"><b>Moving Moons</b><span>World 2. Time your shot through orbiting moons.</span></li>
+      <li data-rise style="--n:2"><b>Black Holes</b><span>World 3.</span></li>
+      <li data-rise><b>Wormholes</b><span>World 4.</span></li>
+      <li data-rise style="--n:1"><b>Grand Tour</b><span>World 5.</span></li>
+      <li data-rise style="--n:2"><b>Daily Hole</b><span>A new hole every day, the same for everyone. Free.</span></li>
+    </ul>
+  </div>
+  <div class="wrap more">
+    <h2 data-words><span class="w"><span>Free</span></span> <span class="w" style="--n:1"><span>to</span></span> <span class="w" style="--n:2"><span>start.</span></span><br><span class="w" style="--n:3"><span><em>Pro,</em></span></span> <span class="w" style="--n:4"><span><em>once.</em></span></span></h2>
+    <ul class="tiles" style="--cols:2">
+      <li data-rise><b>Free</b><span>World 1 and the Daily Hole, with stars and stickers to earn on every hole.</span></li>
+      <li data-rise style="--n:1"><b>Gravity Golf Pro · US$2.99</b><span>A one-time purchase. Unlocks Worlds 2–5, unlimited hints, the Nebula and Beach balls and the Candy and Confetti trails.</span></li>
+    </ul>
+    <div class="faq" data-rise>
+      <details><summary>When does the Daily Hole change?</summary><p>At midnight UTC, so everyone plays the same hole.</p></details>
+      <details><summary>I bought Pro on another device.</summary><p>On Home, tap ? (How to play), then Restore Purchases.</p></details>
+      <details><summary>Is Pro shared with my family?</summary><p>Pro isn't shared through Family Sharing, so each Apple Account buys it separately.</p></details>
+      <details><summary>What does it collect about me?</summary><p>Nothing. Your progress is saved on your iPhone and, if you use iCloud, in your own iCloud. <a href="/gravity-golf/privacy/">Read the privacy policy</a>.</p></details>
+    </div>
+  </div>
+  <div class="wrap end">
+    <img class="ico" data-rise src="/assets/gravity-golf-icon.webp" width="192" height="192" loading="lazy" alt="">
+    <h2 data-words><span class="w"><span>Take</span></span> <span class="w" style="--n:1"><span>your</span></span> <span class="w" style="--n:2"><span><em>shot.</em></span></span></h2>
+    <p data-rise>Free to start, on iPhone.</p>
+    <div data-rise><a class="badge" href="https://apps.apple.com/app/id6840599337"><img src="/assets/app-store-badge.svg" width="192" height="64" alt="Download on the App Store"></a></div>
+    <p class="sub" data-rise><a href="/gravity-golf/">Support</a> · <a href="/gravity-golf/privacy/">Privacy</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p class="hello"><b data-words><span class="w"><span>Say</span></span> <span class="w" style="--n:1"><span>hello.</span></span></b><a href="mailto:hello@madebysirajuddin.com">hello@madebysirajuddin.com</a></p>
+    <ul class="sites">
+      <li><a href="/apps/gravity-golf/">Gravity Golf</a><a href="/gravity-golf/">Support</a><a href="/gravity-golf/privacy/">Privacy</a></li>
+      <li><a href="/apps/baseline/">Baseline</a><a href="/baseline/">Support</a><a href="/baseline/privacy/">Privacy</a></li>
+      <li><a href="/apps/dayn/">Dayn</a><a href="/dayn/">Support</a><a href="/dayn/privacy/">Privacy</a></li>
+      <li><a href="/apps/dont-bend/">Don't Bend</a><a href="/dont-bend/">Support</a><a href="/dont-bend/privacy/">Privacy</a></li>
+    </ul>
+    <p class="links"><a href="/">All apps</a><a href="https://www.instagram.com/madebysirajuddin/">Instagram</a></p>
+    <div class="fine">
+      <p>This site uses no cookies, no analytics and no trackers.</p>
+      <p>© 2026 Mohammed Sirajuddin. Apple, the Apple logo, iPhone and Apple Watch are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+    </div>
+  </div>
+</footer>
+<i class="dot" aria-hidden="true"></i>
+<div class="cta-bar">
+  <img src="/assets/gravity-golf-icon.webp" width="192" height="192" alt="">
+  <p>Gravity Golf<span>Free to start · iPhone</span></p>
+  <a class="badge sm" href="https://apps.apple.com/app/id6840599337"><img src="/assets/app-store-badge.svg" width="132" height="44" alt="Download on the App Store"></a>
+</div>
+<script src="/assets/site.js"></script>
+</body>
+</html>
