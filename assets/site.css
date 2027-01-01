@@ -396,7 +396,7 @@ h1{margin-top:10px;font-size:clamp(2.4rem,12.6vw,5rem);line-height:1;letter-spac
 .next h2{font-size:clamp(2.1rem,11.4vw,4.5rem);line-height:1;letter-spacing:-.01em}
 .next p{margin-top:14px;max-width:32ch;color:var(--soft);text-wrap:pretty}
 .next .pill{margin-top:26px}
-.shelf{order:-1;display:flex;gap:clamp(14px,4vw,30px);padding-left:6px}
+.shelf{order:-1;display:flex;align-items:flex-start;gap:clamp(14px,4vw,30px);padding-left:6px}
 .slot{position:relative;width:21%;max-width:150px;aspect-ratio:1;border-radius:27%;border:4px dashed rgba(255,243,227,.4);rotate:-7deg;display:grid;place-items:center;color:rgba(255,243,227,.45)}
 .slot:nth-child(2){rotate:4deg;margin-top:22px}
 .slot:nth-child(3){rotate:-3deg}
